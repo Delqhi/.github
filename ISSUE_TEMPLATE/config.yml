@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Need a discussion before opening an issue?
+    url: https://github.com/Delqhi
+    about: Start with a discussion if the topic is still exploratory or needs clarification.
+  - name: View all projects
+    url: https://github.com/Delqhi?tab=repositories
+    about: Browse all public repositories under the Delqhi account.
